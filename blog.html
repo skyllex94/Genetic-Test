@@ -89,28 +89,11 @@
             <div class="row">
                 <div class="col-12">
                     <h1 class="text-center mb-3">Блог</h1>
-                    <p class="text-center mb-5 lead">Новини, съвети и интересни факти за дерматоглификата и пръстовите отпечатъци.</p>
+                    <p class="text-center mb-5 lead">Изумителната сила на информацията, която трансформира живота ти. Съвети и интересни факти за дерматоглификата и пръстовите отпечатъци, личностно развитие и психология.</p>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <article class="card h-100 shadow-sm blog-card">
-                        <img src="img/revolucia.png" class="card-img-top blog-card-img" alt="Съгласни ли сте?">
-                        <div class="card-body d-flex flex-column">
-                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>02.04.2025 | Размисъл</small>
-                            <h5 class="card-title">Съгласни ли сте?</h5>
-                            <p class="card-text">Как ние като мислещи създания може да загубим битката с ИИ, ако не се замислим по-надълбоко в същността на живота...</p>
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
-                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
-                            </div>
-                            <div class="mt-auto">
-                                <a target="_blank" rel="noopener" href="blog-post-1.html" class="btn btn-success">Прочети още →</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-md-4 mb-4">
+            <div class="row" id="blog-list">
+                <div class="col-md-4 mb-4" data-date="2026-09-15">
                     <article class="card h-100 shadow-sm blog-card">
                         <img src="img/kids.jpg" class="card-img-top blog-card-img" alt="Пръстови отпечатъци при деца">
                         <div class="card-body d-flex flex-column">
@@ -127,7 +110,7 @@
                         </div>
                     </article>
                 </div>
-                <div class="col-md-4 mb-4">
+                <div class="col-md-4 mb-4" data-date="2026-09-08">
                     <article class="card h-100 shadow-sm blog-card">
                         <img src="img/fingers.jpg" class="card-img-top blog-card-img" alt="Видове пръстови отпечатъци">
                         <div class="card-body d-flex flex-column">
@@ -144,11 +127,113 @@
                         </div>
                     </article>
                 </div>
+                <div class="col-md-4 mb-4" data-date="2025-04-02">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/revolucia.png" class="card-img-top blog-card-img" alt="Съгласни ли сте?">
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>02.04.2025 | Размисъл</small>
+                            <h5 class="card-title">Съгласни ли сте?</h5>
+                            <p class="card-text">Как ние като мислещи създания може да загубим битката с ИИ, ако не се замислим по-надълбоко в същността на живота...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-1.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4 mb-4" data-date="2023-05-14">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/trudni-momenti.jpg" class="card-img-top blog-card-img" alt="Трудните моменти те правят по-силен">
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>14.05.2023 | Мотивация</small>
+                            <h5 class="card-title">Трудните моменти те правят по-силен</h5>
+                            <p class="card-text">Всеки има в живота си трудни дни. Но защо са ни трудностите? Трудните моменти идват, за да покажат, че нещо трябва да се промени...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-4.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4 mb-4" data-date="2023-02-25">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/niva-na-saznanie.jpg" class="card-img-top blog-card-img" alt="Нива на човешкото съзнание – Дейвид Хокинс">
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>25.02.2023 | Съзнание</small>
+                            <h5 class="card-title">Нива на човешкото съзнание – Дейвид Хокинс</h5>
+                            <p class="card-text">Човешкото съзнание като логаритмична скала от 1 до 1000 – нива на сила и мощ, от Срам до Просветление...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-5.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4 mb-4" data-date="2023-01-17">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/moqta-lichna-sistema.png" class="card-img-top blog-card-img" alt="Моята лична система за развитие">
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>17.01.2023 | Лично развитие</small>
+                            <h5 class="card-title">Моята лична система за развитие – или защо винаги виждам цветно</h5>
+                            <p class="card-text">Ключът към мечтания живот се крие в нашия мозък. Система от карти с послания за отключване на човешкия ум...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-6.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4 mb-4" data-date="2022-08-23">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/polevi.png" class="card-img-top blog-card-img" alt="Диагностика на кармата – Сергей Лазарев">
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>23.08.2022 | Карма</small>
+                            <h5 class="card-title">Диагностика на кармата – Сергей Лазарев</h5>
+                            <p class="card-text">Човекът като информационно-енергетична система – полеви структури, карма и полева саморегулация...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-7.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4 mb-4" data-date="2022-05-29">
+                    <article class="card h-100 shadow-sm blog-card">
+                        <img src="img/introvert.png" class="card-img-top blog-card-img" alt='Интроверт-екстраверт'>
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-muted mb-2"><i class="far fa-calendar-alt me-1"></i>29.05.2022 | Психология</small>
+                            <h5 class="card-title">Къде точно попадате в спектъра "интроверт-екстраверт"</h5>
+                            <p class="card-text">Интровертен или екстравертен тип по Юнг – тест с 20 въпроса и какво означава да си амбиверт...</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/avtor2.860x860.png" class="blog-author-avatar me-2" alt="Ивелина Ангелова - автор">
+                                <div><small class="fw-bold d-block lh-1">Ивелина Ангелова</small><small class="text-muted">Автор</small></div>
+                            </div>
+                            <div class="mt-auto">
+                                <a target="_blank" rel="noopener" href="blog-post-8.html" class="btn btn-success">Прочети още →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
             <!-- Back to Home Button -->
             <div class="row mt-4">
                 <div class="col-12 text-center">
-                    <p class="text-muted">За да добавите нова статия: копирайте <code>blog-post-1.html</code> → <code>blog-post-4.html</code>, сменете текста и добавете нова карта тук.</p>
+                    <p class="text-muted">За нова статия: копирайте <code>blog-post-1.html</code> → <code>blog-post-9.html</code>, добавете нова карта с <code>data-date="ГГГГ-ММ-ДД"</code> — подреждането най-нова първа става автоматично.</p>
                     <a href="index.html" class="btn btn-outline-primary">← Обратно към Начало</a>
                 </div>
             </div>
@@ -174,6 +259,18 @@
             <a class="text-white" href="index.html">Genetic Test - Svishtov ©</a>
         </div>
     </footer>
+    <script>
+        // Автоматично подреждане на статиите от най-нова към най-стара по data-date (ГГГГ-ММ-ДД)
+        document.addEventListener('DOMContentLoaded', function() {
+            var list = document.getElementById('blog-list');
+            if (!list) return;
+            var items = Array.from(list.children);
+            items.sort(function(a, b) {
+                return (b.getAttribute('data-date') || '').localeCompare(a.getAttribute('data-date') || '');
+            });
+            items.forEach(function(el) { list.appendChild(el); });
+        });
+    </script>
 </body>
 
 </html>
